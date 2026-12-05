@@ -1,0 +1,20 @@
+{
+  "name": "roma",
+  "package": "roma",
+  "version": "1.0.0",
+  "title": "مكتبة roma — مكتبة roma للغة APL للغة APL",
+  "description": "مكتبة roma للغة APL. كلمات عربية للغة APL تلف حزمة roma.",
+  "entry": "roma_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "roma"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "roma"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-roma"
+}
