@@ -3,7 +3,7 @@
  "package": "roma",
  "version": "1.0.0",
  "title": "مكتبة roma للغة APL",
- "description": "مكتبة roma للغة APL. كلمات عربية للغة APL تلف حزمة roma.",
+ "description": "تمثيل الدوران ثلاثي الأبعاد بأسماء عربية: التحويلات والزوايا.",
  "entry": "roma_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
